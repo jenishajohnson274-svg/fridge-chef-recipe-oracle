@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## FridgeChef architecture
+- Serve the imported legacy website in a same-origin full-screen iframe; keeping its DOM, scripts and styles isolated preserves its existing appearance and workflows.
+- Keep assistant processing in a TanStack server route and Gemini calls in server-only modules; platform deployment does not support adding new Supabase Edge Functions.
+- Index immutable original website documents offline with the same Gemini embedding model and native dimension used for queries; never seed data during page loads.
+- Treat browser inventory as a validated visitor-owned snapshot, never as authoritative recipe or website knowledge; isolate it using a server-issued HttpOnly session token and service-only database access.
+- Require server domain classification, pgvector retrieval, sufficiency validation and exact source-excerpt verification before returning assistant answers; never expose model-generated facts without source validation.

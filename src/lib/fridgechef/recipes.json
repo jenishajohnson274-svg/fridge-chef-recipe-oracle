@@ -1,0 +1,1416 @@
+[
+  {
+    "id": 1,
+    "name": "Creamy Palak Paneer",
+    "image": "assets/images/recipe-palak-paneer.jpg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Medium",
+    "estimatedCost": 95,
+    "popular": true,
+    "description": "Silky blanched spinach simmered with garlic, warming spices, and golden cubes of soft paneer.",
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "amount": "250 g"
+      },
+      {
+        "name": "Paneer",
+        "amount": "200 g"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Tomato",
+        "amount": "2 medium"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Ginger",
+        "amount": "1 inch"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Garam Masala",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Milk",
+        "amount": "1/4 cup"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "2 tbsp"
+      }
+    ],
+    "instructions": [
+      "Wash spinach thoroughly and blanch in boiling water for 2 minutes, then transfer immediately to ice water to lock in bright green color.",
+      "Blend the blanched spinach with ginger and half the garlic into a smooth puree.",
+      "Heat cooking oil in a pan, add cumin seeds, chopped onion, and remaining garlic; sauté until golden.",
+      "Add chopped tomatoes, turmeric, and salt; cook until tomatoes soften completely.",
+      "Pour in the spinach puree and simmer on low heat for 5 minutes.",
+      "Stir in milk, garam masala, and paneer cubes. Simmer 3 more minutes and serve warm."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Mediterranean Avocado Egg Toast",
+    "image": "assets/images/recipe-avocado-toast.jpg",
+    "categories": [
+      "Breakfast",
+      "Snacks",
+      "Vegetarian",
+      "Healthy Meals",
+      "Quick Recipes"
+    ],
+    "prepTime": 5,
+    "cookTime": 8,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 85,
+    "popular": true,
+    "description": "Crisp toasted bread layered with zesty smashed avocado, juicy tomatoes, and soft-cooked eggs.",
+    "ingredients": [
+      {
+        "name": "Bread",
+        "amount": "4 slices"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2 pcs"
+      },
+      {
+        "name": "Avocado",
+        "amount": "1 ripe"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Lemon",
+        "amount": "1/2 pc"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Olive Oil",
+        "amount": "1 tbsp"
+      }
+    ],
+    "instructions": [
+      "Toast bread slices until crisp and golden brown.",
+      "Mash avocado in a bowl with fresh lemon juice, a pinch of salt, and black pepper.",
+      "Poach or fry the eggs in a little olive oil until whites are set and yolks remain creamy.",
+      "Spread smashed avocado generously over each toast, top with diced tomatoes and eggs.",
+      "Finish with cracked black pepper and a light drizzle of olive oil."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Street-Style Vegetable Fried Rice",
+    "image": "assets/images/recipe-fried-rice.jpg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Quick Recipes"
+    ],
+    "prepTime": 10,
+    "cookTime": 12,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 55,
+    "popular": true,
+    "description": "High-flame tossed rice packed with crunchy carrots, bell peppers, green peas, and savory soy aroma.",
+    "ingredients": [
+      {
+        "name": "Basmati Rice",
+        "amount": "2 cups cooked"
+      },
+      {
+        "name": "Carrot",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Bell Pepper",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Green Peas",
+        "amount": "1/2 cup"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Garlic",
+        "amount": "3 cloves"
+      },
+      {
+        "name": "Soy Sauce",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      }
+    ],
+    "instructions": [
+      "Finely dice onion, carrot, and bell pepper; mince the garlic.",
+      "Heat oil in a wide wok or skillet over high heat and toss in garlic and onion for 45 seconds.",
+      "Add diced carrot, bell pepper, and green peas; stir-fry 3 minutes until crisp-tender.",
+      "Add cooled cooked rice, soy sauce, black pepper, and salt.",
+      "Toss briskly for 3 minutes until grains are hot and lightly toasted, then serve."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Spiced Masala Omelette & Toast",
+    "image": "assets/images/recipe-masala-omelette.jpg",
+    "categories": [
+      "Breakfast",
+      "Snacks",
+      "Non-Vegetarian",
+      "Quick Recipes"
+    ],
+    "prepTime": 5,
+    "cookTime": 7,
+    "servings": 1,
+    "difficulty": "Easy",
+    "estimatedCost": 35,
+    "popular": true,
+    "description": "Fluffy golden eggs whisked with crisp onions, tomatoes, green chili, and coriander alongside buttered toast.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "amount": "2 pcs"
+      },
+      {
+        "name": "Onion",
+        "amount": "1/2 small"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1/2 small"
+      },
+      {
+        "name": "Green Chili",
+        "amount": "1 pc"
+      },
+      {
+        "name": "Coriander Leaves",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/4 tsp"
+      },
+      {
+        "name": "Bread",
+        "amount": "2 slices"
+      },
+      {
+        "name": "Butter",
+        "amount": "1 tbsp"
+      }
+    ],
+    "instructions": [
+      "Finely chop onion, tomato, green chili, and coriander leaves.",
+      "Whisk eggs with turmeric, salt, and all chopped aromatics until frothy.",
+      "Melt butter in a non-stick skillet over medium heat and toast bread slices lightly first.",
+      "Pour in the egg mixture, swirl gently, and cook 2–3 minutes until golden underneath.",
+      "Fold cleanly and serve hot with crisp buttered toast."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Harvest Quinoa Buddha Bowl",
+    "image": "assets/images/recipe-buddha-bowl.jpg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 95,
+    "popular": true,
+    "description": "A nourishing plant-powered bowl with fluffy quinoa, baby spinach, spiced chickpeas, and lemon dressing.",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Spinach",
+        "amount": "100 g"
+      },
+      {
+        "name": "Chickpeas",
+        "amount": "1 cup cooked"
+      },
+      {
+        "name": "Cucumber",
+        "amount": "1/2 pc"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Sweet Potato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Lemon",
+        "amount": "1 pc"
+      },
+      {
+        "name": "Olive Oil",
+        "amount": "2 tbsp"
+      }
+    ],
+    "instructions": [
+      "Rinse quinoa and simmer in 2 cups salted water for 15 minutes until tender and fluffy.",
+      "Cube sweet potato, toss with half the olive oil and salt, and roast or pan-sear until caramelized.",
+      "Warm chickpeas in a pan with a pinch of spice until lightly crisped.",
+      "Arrange fresh spinach, sliced cucumber, tomatoes, quinoa, sweet potato, and chickpeas in bowls.",
+      "Whisk lemon juice with remaining olive oil and drizzle evenly before serving."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Lemon Herb Grilled Chicken",
+    "image": "assets/images/recipe-herb-chicken.jpg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Non-Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 2,
+    "difficulty": "Medium",
+    "estimatedCost": 145,
+    "popular": true,
+    "description": "Juicy seared chicken breast marinated in zesty lemon, garlic, and herbs with colorful roasted veggies.",
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "amount": "300 g"
+      },
+      {
+        "name": "Lemon",
+        "amount": "1 pc"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Olive Oil",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Bell Pepper",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Carrot",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Oregano",
+        "amount": "1 tsp"
+      }
+    ],
+    "instructions": [
+      "Whisk lemon juice, minced garlic, olive oil, oregano, black pepper, and salt into a marinade.",
+      "Coat chicken breast evenly and marinate for at least 15 minutes.",
+      "Slice bell pepper and carrot into bite-sized strips.",
+      "Sear chicken in a hot grill pan 6–7 minutes per side until cooked through; rest 5 minutes.",
+      "Sauté vegetables in the same pan until charred at the edges and serve alongside sliced chicken."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Kanda Batata Poha",
+    "image": "assets/images/recipe-poha.svg",
+    "categories": [
+      "Breakfast",
+      "Snacks",
+      "Vegetarian",
+      "Healthy Meals",
+      "Quick Recipes"
+    ],
+    "prepTime": 8,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 30,
+    "popular": false,
+    "description": "Light, fluffy flattened rice tempered with mustard seeds, golden potatoes, onions, peanuts, and fresh lemon.",
+    "ingredients": [
+      {
+        "name": "Poha (Flattened Rice)",
+        "amount": "1.5 cups"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Potato",
+        "amount": "1 small"
+      },
+      {
+        "name": "Green Peas",
+        "amount": "1/3 cup"
+      },
+      {
+        "name": "Peanuts",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Mustard Seeds",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Lemon",
+        "amount": "1/2 pc"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "1.5 tbsp"
+      }
+    ],
+    "instructions": [
+      "Rinse poha in a strainer for 10 seconds and let it drain and soften for 5 minutes.",
+      "Heat oil in a kadai, roast peanuts until crunchy, and set aside.",
+      "Crackle mustard seeds in the oil, then add finely diced potato and onion; sauté until tender.",
+      "Add green peas, turmeric, and salt; cook 2 minutes.",
+      "Fold in softened poha gently, steam covered for 2 minutes, top with peanuts and fresh lemon juice."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Yellow Dal Tadka & Rice",
+    "image": "assets/images/recipe-dal-tadka.svg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 10,
+    "cookTime": 25,
+    "servings": 3,
+    "difficulty": "Easy",
+    "estimatedCost": 48,
+    "popular": false,
+    "description": "Comforting spiced yellow lentils finished with aromatic garlic-cumin ghee tempering over steamed rice.",
+    "ingredients": [
+      {
+        "name": "Toor Dal",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Basmati Rice",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Ghee",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Coriander Leaves",
+        "amount": "2 tbsp"
+      }
+    ],
+    "instructions": [
+      "Pressure-cook rinsed toor dal with turmeric, salt, and 3 cups water until soft and creamy.",
+      "Simmer basmati rice separately until fluffy.",
+      "In a small pan, heat ghee and sizzle cumin seeds and sliced garlic until fragrant.",
+      "Add chopped onion and tomato; sauté until soft and spiced.",
+      "Pour the sizzling tadka over hot dal, garnish with coriander leaves, and serve with rice."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Creamy Garlic Spinach Pasta",
+    "image": "assets/images/recipe-garlic-pasta.svg",
+    "categories": [
+      "Dinner",
+      "Vegetarian",
+      "Quick Recipes"
+    ],
+    "prepTime": 8,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 75,
+    "popular": false,
+    "description": "Al dente pasta coated in a velvety garlic-milk cheese sauce studded with fresh spinach and sweet tomatoes.",
+    "ingredients": [
+      {
+        "name": "Pasta",
+        "amount": "200 g"
+      },
+      {
+        "name": "Spinach",
+        "amount": "100 g"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Milk",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Cheese",
+        "amount": "60 g"
+      },
+      {
+        "name": "Butter",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Oregano",
+        "amount": "1/2 tsp"
+      }
+    ],
+    "instructions": [
+      "Boil pasta in salted water until al dente, reserving 1/4 cup pasta water.",
+      "Melt butter in a skillet and sauté minced garlic for 1 minute until fragrant.",
+      "Add diced tomato and chopped spinach; wilt spinach for 2 minutes.",
+      "Pour in milk, bring to a gentle simmer, and stir in grated cheese, oregano, and black pepper.",
+      "Toss drained pasta into the sauce with a splash of pasta water until glossy."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Homestyle Butter Chicken",
+    "image": "assets/images/recipe-butter-chicken.svg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Non-Vegetarian"
+    ],
+    "prepTime": 20,
+    "cookTime": 25,
+    "servings": 3,
+    "difficulty": "Medium",
+    "estimatedCost": 175,
+    "popular": false,
+    "description": "Tender yogurt-marinated chicken simmered in a rich, velvety tomato-butter gravy with garam masala.",
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "amount": "350 g"
+      },
+      {
+        "name": "Tomato",
+        "amount": "3 medium"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Yogurt",
+        "amount": "1/3 cup"
+      },
+      {
+        "name": "Butter",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Ginger",
+        "amount": "1 inch"
+      },
+      {
+        "name": "Garam Masala",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cream",
+        "amount": "2 tbsp"
+      }
+    ],
+    "instructions": [
+      "Marinate chicken cubes in yogurt, half the ginger-garlic paste, garam masala, and salt for 15 minutes.",
+      "Pan-sear marinated chicken in 1 tbsp butter until lightly charred and set aside.",
+      "In the same pan, sauté onions, remaining garlic-ginger, and chopped tomatoes until soft, then blend smooth.",
+      "Return tomato puree to the pan with remaining butter and simmer 6 minutes.",
+      "Fold in seared chicken and cream; simmer 4 minutes until luscious."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Classic Egg Bhurji & Roti",
+    "image": "assets/images/recipe-egg-bhurji.svg",
+    "categories": [
+      "Breakfast",
+      "Dinner",
+      "Non-Vegetarian",
+      "Quick Recipes"
+    ],
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 42,
+    "popular": false,
+    "description": "Indian-spiced soft scrambled eggs tossed with caramelized onions, tomatoes, and green chilies.",
+    "ingredients": [
+      {
+        "name": "Eggs",
+        "amount": "4 pcs"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Green Chili",
+        "amount": "1 pc"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/4 tsp"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Wheat Flour",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "1.5 tbsp"
+      }
+    ],
+    "instructions": [
+      "Prepare soft rotis from wheat flour dough or warm ready rotis on a tawa.",
+      "Heat oil in a skillet, add cumin seeds, chopped onion, and green chili; sauté until translucent.",
+      "Stir in chopped tomato, turmeric, and salt; cook 2 minutes.",
+      "Crack eggs directly into the pan and scramble gently on medium-low heat until soft curds form.",
+      "Serve piping hot wrapped in or alongside warm rotis."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Crispy Besan Chilla",
+    "image": "assets/images/recipe-besan-chilla.svg",
+    "categories": [
+      "Breakfast",
+      "Snacks",
+      "Vegetarian",
+      "Healthy Meals",
+      "Quick Recipes"
+    ],
+    "prepTime": 5,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 28,
+    "popular": false,
+    "description": "Protein-rich savory chickpea-flour crepes loaded with chopped spinach, onions, and juicy tomatoes.",
+    "ingredients": [
+      {
+        "name": "Besan (Gram Flour)",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 small"
+      },
+      {
+        "name": "Spinach",
+        "amount": "50 g"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/4 tsp"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "1 tbsp"
+      }
+    ],
+    "instructions": [
+      "Whisk besan with water, turmeric, cumin seeds, and salt into a smooth pouring batter.",
+      "Fold in finely chopped onion, tomato, and shredded spinach.",
+      "Lightly oil a hot tawa, ladle batter, and spread gently into a thin circle.",
+      "Cook 2 minutes per side until golden and crisp at the edges."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Aloo Paratha with Curd",
+    "image": "assets/images/recipe-aloo-paratha.svg",
+    "categories": [
+      "Breakfast",
+      "Lunch",
+      "Vegetarian"
+    ],
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Medium",
+    "estimatedCost": 45,
+    "popular": false,
+    "description": "Flaky whole-wheat flatbreads stuffed with spiced mashed potatoes, topped with butter and cooling yogurt.",
+    "ingredients": [
+      {
+        "name": "Wheat Flour",
+        "amount": "1.5 cups"
+      },
+      {
+        "name": "Potato",
+        "amount": "2 boiled"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Green Chili",
+        "amount": "1 pc"
+      },
+      {
+        "name": "Coriander Leaves",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Butter",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Yogurt",
+        "amount": "1/2 cup"
+      }
+    ],
+    "instructions": [
+      "Knead wheat flour with water and a pinch of salt into a soft, pliable dough.",
+      "Mash boiled potatoes and mix with finely chopped onion, green chili, coriander, cumin, and salt.",
+      "Stuff dough balls with the spiced potato filling and roll gently into parathas.",
+      "Cook on a hot griddle with butter until golden spots appear on both sides.",
+      "Serve hot with chilled yogurt."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Garlic Chicken Stir-Fry",
+    "image": "assets/images/recipe-chicken-stirfry.svg",
+    "categories": [
+      "Dinner",
+      "Lunch",
+      "Non-Vegetarian",
+      "Healthy Meals",
+      "Quick Recipes"
+    ],
+    "prepTime": 10,
+    "cookTime": 12,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 130,
+    "popular": false,
+    "description": "High-protein chicken strips seared with crisp bell peppers, carrots, and broccoli in a savory garlic glaze.",
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "amount": "250 g"
+      },
+      {
+        "name": "Bell Pepper",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Carrot",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Broccoli",
+        "amount": "1 cup florets"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Soy Sauce",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      }
+    ],
+    "instructions": [
+      "Slice chicken breast into thin strips and toss with black pepper and 1 tbsp soy sauce.",
+      "Heat oil in a wok on high heat and sear chicken 4–5 minutes until browned; remove briefly.",
+      "Stir-fry garlic, broccoli, carrot, and bell pepper for 3 minutes until vibrant and tender-crisp.",
+      "Return chicken with remaining soy sauce, toss 2 minutes, and serve hot."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Banana Oat Protein Smoothie",
+    "image": "assets/images/recipe-banana-smoothie.svg",
+    "categories": [
+      "Breakfast",
+      "Snacks",
+      "Vegetarian",
+      "Healthy Meals",
+      "Quick Recipes"
+    ],
+    "prepTime": 4,
+    "cookTime": 0,
+    "servings": 1,
+    "difficulty": "Easy",
+    "estimatedCost": 32,
+    "popular": false,
+    "description": "Velvety no-cook breakfast shake blending sweet banana, rolled oats, yogurt, milk, and warm cinnamon.",
+    "ingredients": [
+      {
+        "name": "Banana",
+        "amount": "1 ripe"
+      },
+      {
+        "name": "Milk",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Oats",
+        "amount": "1/3 cup"
+      },
+      {
+        "name": "Yogurt",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Honey",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cinnamon",
+        "amount": "1/4 tsp"
+      }
+    ],
+    "instructions": [
+      "Add sliced banana, oats, chilled milk, yogurt, honey, and cinnamon into a blender.",
+      "Blend on high for 40 seconds until completely smooth and frothy.",
+      "Pour into a chilled glass and dust with extra cinnamon."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Masala Khichdi Comfort Bowl",
+    "image": "assets/images/recipe-khichdi.svg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Easy",
+    "estimatedCost": 40,
+    "popular": false,
+    "description": "One-pot wholesome rice and moong dal simmered with peas, potatoes, cumin, turmeric, and pure ghee.",
+    "ingredients": [
+      {
+        "name": "Basmati Rice",
+        "amount": "3/4 cup"
+      },
+      {
+        "name": "Moong Dal",
+        "amount": "1/2 cup"
+      },
+      {
+        "name": "Potato",
+        "amount": "1 small"
+      },
+      {
+        "name": "Green Peas",
+        "amount": "1/3 cup"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Ghee",
+        "amount": "1.5 tbsp"
+      }
+    ],
+    "instructions": [
+      "Rinse rice and moong dal together and soak for 10 minutes.",
+      "Heat ghee in a pressure cooker or deep pot, crackle cumin seeds, and sauté chopped tomato and potato.",
+      "Add green peas, turmeric, drained rice-dal, salt, and 3.5 cups water.",
+      "Cook until soft and porridge-like (3 whistles or 18 minutes covered).",
+      "Finish with a teaspoon of ghee on top."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Paneer Bhurji Toasties",
+    "image": "assets/images/recipe-paneer-toast.svg",
+    "categories": [
+      "Breakfast",
+      "Snacks",
+      "Vegetarian",
+      "Quick Recipes"
+    ],
+    "prepTime": 7,
+    "cookTime": 10,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 68,
+    "popular": false,
+    "description": "Crisp golden sandwiches packed with spiced crumbled paneer, crunchy bell peppers, and fresh coriander.",
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "amount": "150 g"
+      },
+      {
+        "name": "Bread",
+        "amount": "4 slices"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Tomato",
+        "amount": "1 small"
+      },
+      {
+        "name": "Bell Pepper",
+        "amount": "1/2 pc"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/4 tsp"
+      },
+      {
+        "name": "Butter",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Coriander Leaves",
+        "amount": "2 tbsp"
+      }
+    ],
+    "instructions": [
+      "Crumble paneer finely with your fingers.",
+      "Sauté chopped onion, bell pepper, and tomato in 1/2 tbsp butter until softened.",
+      "Add crumbled paneer, turmeric, salt, and coriander leaves; toss 3 minutes.",
+      "Spoon filling between bread slices and toast with remaining butter until crisp and golden."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Chana Masala Bowl",
+    "image": "assets/images/recipe-chana-masala.svg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Easy",
+    "estimatedCost": 58,
+    "popular": false,
+    "description": "Hearty chickpeas braised in a tangy onion-tomato gravy with roasted cumin, garam masala, and lemon.",
+    "ingredients": [
+      {
+        "name": "Chickpeas",
+        "amount": "2 cups cooked"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 large"
+      },
+      {
+        "name": "Tomato",
+        "amount": "2 medium"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves"
+      },
+      {
+        "name": "Ginger",
+        "amount": "1 inch"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Garam Masala",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Lemon",
+        "amount": "1/2 pc"
+      }
+    ],
+    "instructions": [
+      "Heat oil in a pan, crackle cumin seeds, and sauté finely chopped onion, garlic, and ginger until golden.",
+      "Add chopped tomatoes and cook down into a thick, glossy masala.",
+      "Stir in garam masala and salt, then add chickpeas with 1/2 cup water.",
+      "Simmer 10 minutes, lightly mashing a few chickpeas to thicken the gravy; finish with lemon juice."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Garden Cucumber Raita & Veg Pulao",
+    "image": "assets/images/recipe-veg-pulao.svg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Vegetarian"
+    ],
+    "prepTime": 12,
+    "cookTime": 20,
+    "servings": 3,
+    "difficulty": "Easy",
+    "estimatedCost": 65,
+    "popular": false,
+    "description": "Fragrant basmati rice cooked with carrots, green peas, and garam masala, paired with cool cucumber raita.",
+    "ingredients": [
+      {
+        "name": "Basmati Rice",
+        "amount": "1.5 cups"
+      },
+      {
+        "name": "Carrot",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Green Peas",
+        "amount": "1/2 cup"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Cucumber",
+        "amount": "1/2 pc"
+      },
+      {
+        "name": "Yogurt",
+        "amount": "3/4 cup"
+      },
+      {
+        "name": "Cumin Seeds",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Ghee",
+        "amount": "1 tbsp"
+      },
+      {
+        "name": "Garam Masala",
+        "amount": "1/2 tsp"
+      }
+    ],
+    "instructions": [
+      "Sauté sliced onion and cumin seeds in ghee, then add diced carrot, green peas, and garam masala.",
+      "Stir in soaked basmati rice and 2.5 cups hot water; simmer covered 15 minutes until fluffy.",
+      "Meanwhile, grate cucumber and whisk into chilled yogurt with a pinch of salt and roasted cumin.",
+      "Serve warm aromatic pulao alongside the cooling cucumber raita."
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Roasted Tomato & Garlic Soup",
+    "image": "assets/images/recipe-tomato-soup.svg",
+    "categories": [
+      "Snacks",
+      "Dinner",
+      "Vegetarian",
+      "Healthy Meals"
+    ],
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 44,
+    "popular": false,
+    "description": "Velvety, naturally sweet tomato soup infused with mellow roasted garlic, butter, and crisp croutons.",
+    "ingredients": [
+      {
+        "name": "Tomato",
+        "amount": "4 large"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Garlic",
+        "amount": "5 cloves"
+      },
+      {
+        "name": "Butter",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Bread",
+        "amount": "2 slices"
+      },
+      {
+        "name": "Milk",
+        "amount": "1/4 cup"
+      }
+    ],
+    "instructions": [
+      "Simmer quartered tomatoes, onion, and garlic in butter for 10 minutes until soft and fragrant.",
+      "Add 1.5 cups water, simmer 8 minutes, then blend until completely smooth.",
+      "Return to pot, stir in milk, black pepper, and salt.",
+      "Cube bread and toast in a dry pan for crunchy croutons; serve topped over warm soup."
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Egg Fried Noodles",
+    "image": "assets/images/recipe-egg-noodles.svg",
+    "categories": [
+      "Dinner",
+      "Snacks",
+      "Non-Vegetarian",
+      "Quick Recipes"
+    ],
+    "prepTime": 8,
+    "cookTime": 12,
+    "servings": 2,
+    "difficulty": "Easy",
+    "estimatedCost": 62,
+    "popular": false,
+    "description": "Springy wok-tossed noodles with fluffy scrambled eggs, julienned carrots, bell peppers, and soy sauce.",
+    "ingredients": [
+      {
+        "name": "Noodles",
+        "amount": "200 g"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2 pcs"
+      },
+      {
+        "name": "Carrot",
+        "amount": "1 small"
+      },
+      {
+        "name": "Bell Pepper",
+        "amount": "1 small"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Garlic",
+        "amount": "3 cloves"
+      },
+      {
+        "name": "Soy Sauce",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1/2 tsp"
+      }
+    ],
+    "instructions": [
+      "Boil noodles until tender, drain, and rinse briefly under cool water.",
+      "Scramble eggs in 1 tbsp hot oil and set aside.",
+      "Stir-fry garlic, sliced onion, carrot, and bell pepper over high heat for 2–3 minutes.",
+      "Add noodles, soy sauce, black pepper, and scrambled eggs; toss well for 2 minutes."
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Crispy Potato & Pea Cutlets",
+    "image": "assets/images/recipe-veg-cutlets.svg",
+    "categories": [
+      "Snacks",
+      "Vegetarian"
+    ],
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 3,
+    "difficulty": "Medium",
+    "estimatedCost": 38,
+    "popular": false,
+    "description": "Golden pan-seared patties of spiced mashed potato, sweet green peas, and toasted breadcrumb crunch.",
+    "ingredients": [
+      {
+        "name": "Potato",
+        "amount": "3 boiled"
+      },
+      {
+        "name": "Green Peas",
+        "amount": "1/2 cup"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 small"
+      },
+      {
+        "name": "Bread",
+        "amount": "2 slices"
+      },
+      {
+        "name": "Coriander Leaves",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Garam Masala",
+        "amount": "1/2 tsp"
+      },
+      {
+        "name": "Cooking Oil",
+        "amount": "2 tbsp"
+      }
+    ],
+    "instructions": [
+      "Blitz bread slices into fresh breadcrumbs.",
+      "Mash boiled potatoes with steamed green peas, finely chopped onion, coriander, garam masala, salt, and half the crumbs.",
+      "Shape into 6 neat round patties and press remaining crumbs onto the outside.",
+      "Pan-fry in shallow oil 3 minutes per side until crisp and golden brown."
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Apple Cinnamon Overnight Oats",
+    "image": "assets/images/recipe-overnight-oats.svg",
+    "categories": [
+      "Breakfast",
+      "Vegetarian",
+      "Healthy Meals",
+      "Quick Recipes"
+    ],
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 1,
+    "difficulty": "Easy",
+    "estimatedCost": 46,
+    "popular": false,
+    "description": "Creamy chilled oats soaked with milk, yogurt, crisp diced apple, honey, and warming cinnamon.",
+    "ingredients": [
+      {
+        "name": "Oats",
+        "amount": "1/2 cup"
+      },
+      {
+        "name": "Milk",
+        "amount": "3/4 cup"
+      },
+      {
+        "name": "Apple",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Yogurt",
+        "amount": "2 tbsp"
+      },
+      {
+        "name": "Honey",
+        "amount": "1.5 tsp"
+      },
+      {
+        "name": "Cinnamon",
+        "amount": "1/2 tsp"
+      }
+    ],
+    "instructions": [
+      "Combine rolled oats, milk, yogurt, honey, and cinnamon in a jar or bowl.",
+      "Fold in half of the finely diced apple and chill at least 2 hours or overnight.",
+      "Top with the remaining crisp apple cubes just before eating."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Peppery Chicken & Rice Skillet",
+    "image": "assets/images/recipe-chicken-rice.svg",
+    "categories": [
+      "Lunch",
+      "Dinner",
+      "Non-Vegetarian"
+    ],
+    "prepTime": 10,
+    "cookTime": 22,
+    "servings": 2,
+    "difficulty": "Medium",
+    "estimatedCost": 125,
+    "popular": false,
+    "description": "One-pan golden chicken bites simmered with aromatic basmati rice, bell peppers, and cracked black pepper.",
+    "ingredients": [
+      {
+        "name": "Chicken Breast",
+        "amount": "250 g"
+      },
+      {
+        "name": "Basmati Rice",
+        "amount": "1 cup"
+      },
+      {
+        "name": "Onion",
+        "amount": "1 medium"
+      },
+      {
+        "name": "Bell Pepper",
+        "amount": "1 small"
+      },
+      {
+        "name": "Garlic",
+        "amount": "3 cloves"
+      },
+      {
+        "name": "Butter",
+        "amount": "1.5 tbsp"
+      },
+      {
+        "name": "Black Pepper",
+        "amount": "1 tsp"
+      },
+      {
+        "name": "Turmeric Powder",
+        "amount": "1/4 tsp"
+      }
+    ],
+    "instructions": [
+      "Cut chicken into bite-sized pieces and season with salt and black pepper.",
+      "Brown chicken in butter inside a deep skillet, then add garlic, onion, and bell pepper.",
+      "Stir in rinsed basmati rice, turmeric, and 2 cups warm water.",
+      "Cover and simmer gently for 15 minutes until rice absorbs the flavorful broth."
+    ]
+  }
+]
